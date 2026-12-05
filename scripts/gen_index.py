@@ -2,7 +2,8 @@
 # Copyright 2026 Vyges. All Rights Reserved. Apache-2.0.
 """Regenerate pdk-catalog/index.json from the PDK mirror repos Vyges maintains.
 
-For each PDK entry whose ``mirror`` is a dedicated ``vyges-tools`` data repo, this
+For each PDK entry whose ``mirror`` is a dedicated data repo in one of our organizations
+(``vyges-tools``, or ``vyges-ip`` for the mirrors kept there), this
 refreshes ``versions[]`` / ``latest`` from that repo's git tags, recomputes the
 ``content_hash`` (sha256 of the descriptor), and stamps ``generated_at`` /
 ``generated_sha`` / ``pdk_count``.
@@ -25,7 +26,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INDEX = os.path.join(ROOT, "index.json")
 DESCRIPTORS = os.path.join(ROOT, "descriptors")
 API = "https://api.github.com"
-ORG = "vyges-tools"
+# The organizations whose mirrors are ours, so their tags are our release versions.
+ORGS = ("vyges-tools", "vyges-ip")
 # Builders (not versioned PDK-data repos): their tags are not PDK versions.
 SHARED_BUILDERS = {"open_pdks"}
 VERSION_TAG = re.compile(r"^v?\d+(\.\d+){0,3}$|^r\d+p\d+$")
@@ -42,11 +44,11 @@ def gh(path):
 
 
 def repo_from_mirror(mirror):
-    """github.com/vyges-tools/<repo> -> <repo> (only our own mirrors)."""
+    """github.com/<org>/<repo> -> (org, repo), only for our own organizations."""
     if not mirror:
         return None
-    m = re.match(r"github\.com/vyges-tools/([^/]+)$", mirror)
-    return m.group(1) if m else None
+    m = re.match(r"github\.com/([^/]+)/([^/]+)$", mirror)
+    return (m.group(1), m.group(2)) if m and m.group(1) in ORGS else None
 
 
 def version_key(tag):
@@ -61,9 +63,9 @@ def version_key(tag):
         return (1, tag)
 
 
-def version_tags(repo):
+def version_tags(org, repo):
     try:
-        tags = gh("/repos/%s/%s/tags?per_page=100" % (ORG, repo))
+        tags = gh("/repos/%s/%s/tags?per_page=100" % (org, repo))
     except urllib.error.HTTPError as e:
         print("  ! %s: tag fetch failed (HTTP %s)" % (repo, e.code), file=sys.stderr)
         return []
@@ -107,6 +109,11 @@ def main():
 
     before = json.dumps([idx["pdks"], idx.get("pdk_count")], sort_keys=True)
     tag_cache = {}
+    # A mirror that serves several PDKs (one repo, many kits) has tags that are no single
+    # kit's version: like a shared builder, its entries stay hand-maintained.
+    served = {}
+    for e in idx["pdks"]:
+        served[e.get("mirror")] = served.get(e.get("mirror"), 0) + 1
     for entry in idx["pdks"]:
         name = entry["name"]
         descriptor = os.path.join(DESCRIPTORS, name + ".vyges-pdk.json")
@@ -135,16 +142,18 @@ def main():
         repo = repo_from_mirror(entry.get("mirror"))
         if pin:
             print("  %s: commit-pinned %s — versions hand-maintained" % (name, pin))
-        elif repo and repo not in SHARED_BUILDERS:
+        elif repo and served[entry.get("mirror")] > 1:
+            print("  %s: %s serves %d PDKs — versions hand-maintained" % (name, entry.get("mirror"), served[entry.get("mirror")]))
+        elif repo and repo[1] not in SHARED_BUILDERS:
             if repo not in tag_cache:
-                tag_cache[repo] = version_tags(repo)
+                tag_cache[repo] = version_tags(*repo)
             tags = tag_cache[repo]
             if tags:
                 entry["versions"] = tags
                 entry["latest"] = tags[-1]
-                print("  %s: latest=%s (%d tag(s)) <- %s" % (name, tags[-1], len(tags), repo))
+                print("  %s: latest=%s (%d tag(s)) <- %s/%s" % (name, tags[-1], len(tags), *repo))
             else:
-                print("  %s: no version tags on %s — keeping %s" % (name, repo, entry.get("latest")))
+                print("  %s: no version tags on %s/%s — keeping %s" % (name, *repo, entry.get("latest")))
         else:
             print("  %s: mirror=%s — versions hand-maintained" % (name, entry.get("mirror")))
 
