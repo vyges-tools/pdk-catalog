@@ -1,10 +1,10 @@
 {
   "schema": "vyges-pdk-catalog/index-v1",
-  "generated_at": "2026-10-30T11:50:41Z",
-  "generated_sha": "943cb6a8c1a30558c976844f1b742a0b0889ad98",
+  "generated_at": "2026-12-05T02:50:57Z",
+  "generated_sha": "2c8f40c5654daacfb5a81d4b7b7d1e528c973e83",
   "repo": "vyges-tools/pdk-catalog",
   "org": "vyges-tools",
-  "pdk_count": 8,
+  "pdk_count": 19,
   "pdks": [
     {
       "name": "sky130a",
@@ -154,6 +154,204 @@
       "content_hash": "a00ab373856145e5267f0a3834b3cd0cc08de3b983d56fbba88b45aa13fc8b64",
       "status": "preview",
       "pin": "main@fe179cb2aa424f93a2199a78bbbbed26c738f79c"
+    },
+    {
+      "name": "cornerstone_si220",
+      "node": "220nm-SOI",
+      "foundry": "CORNERSTONE",
+      "design_types": [
+        "photonic"
+      ],
+      "source": "local",
+      "latest": "main-20261205",
+      "versions": [
+        "main-20261205"
+      ],
+      "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/cornerstone_si220.vyges-pdk.json",
+      "mirror": "github.com/vyges-ip/gdsfactory-cspdk",
+      "content_hash": "efbe50c0962f8862c167dcb3d0190b6c74bf0e551134ec0d5b5348d02f349150",
+      "status": "preview",
+      "pin": "main@8e7e409849bd6f232f2d2f597f43ba030f3a421e"
+    },
+    {
+      "name": "cornerstone_si340",
+      "node": "340nm-SOI",
+      "foundry": "CORNERSTONE",
+      "design_types": [
+        "photonic"
+      ],
+      "source": "local",
+      "latest": "main-20261205",
+      "versions": [
+        "main-20261205"
+      ],
+      "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/cornerstone_si340.vyges-pdk.json",
+      "mirror": "github.com/vyges-ip/gdsfactory-cspdk",
+      "content_hash": "e9d89b3790446a390859f1cea49190a6bef4afda927a0c4028e95f3b0d3fd2c5",
+      "status": "preview",
+      "pin": "main@8e7e409849bd6f232f2d2f597f43ba030f3a421e"
+    },
+    {
+      "name": "cornerstone_si500",
+      "node": "500nm-SOI",
+      "foundry": "CORNERSTONE",
+      "design_types": [
+        "photonic"
+      ],
+      "source": "local",
+      "latest": "main-20261205",
+      "versions": [
+        "main-20261205"
+      ],
+      "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/cornerstone_si500.vyges-pdk.json",
+      "mirror": "github.com/vyges-ip/gdsfactory-cspdk",
+      "content_hash": "c95488a2e003ba1e6ac81064b95d713377762ce00ac72506d479ad26f544f53a",
+      "status": "preview",
+      "pin": "main@8e7e409849bd6f232f2d2f597f43ba030f3a421e"
+    },
+    {
+      "name": "cornerstone_sin200",
+      "node": "200nm-SiN",
+      "foundry": "CORNERSTONE",
+      "design_types": [
+        "photonic"
+      ],
+      "source": "local",
+      "latest": "main-20261205",
+      "versions": [
+        "main-20261205"
+      ],
+      "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/cornerstone_sin200.vyges-pdk.json",
+      "mirror": "github.com/vyges-ip/gdsfactory-cspdk",
+      "content_hash": "451f6c42a3a4ce625ec4d5b799a9a5e2b1fa56ea20016f687b0b20f1326cec3e",
+      "status": "preview",
+      "pin": "main@8e7e409849bd6f232f2d2f597f43ba030f3a421e"
+    },
+    {
+      "name": "cornerstone_sin300",
+      "node": "300nm-SiN",
+      "foundry": "CORNERSTONE",
+      "design_types": [
+        "photonic"
+      ],
+      "source": "local",
+      "latest": "main-20261205",
+      "versions": [
+        "main-20261205"
+      ],
+      "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/cornerstone_sin300.vyges-pdk.json",
+      "mirror": "github.com/vyges-ip/gdsfactory-cspdk",
+      "content_hash": "328f7c637acfa0b3779a13784cba54be975ac71e681c8db9734ec84a8b889880",
+      "status": "preview",
+      "pin": "main@8e7e409849bd6f232f2d2f597f43ba030f3a421e"
+    },
+    {
+      "name": "lxt_lnoi400",
+      "node": "400nm-LNOI",
+      "foundry": "Luxtelligence",
+      "design_types": [
+        "photonic"
+      ],
+      "source": "local",
+      "latest": "main-20261205",
+      "versions": [
+        "main-20261205"
+      ],
+      "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/lxt_lnoi400.vyges-pdk.json",
+      "mirror": "github.com/vyges-ip/luxtelligence-lxt-pdk-gf",
+      "content_hash": "b31255cf39b35719d5e94f4ef90bca5ee3395c8f281f7b354bf48ad1d9841e16",
+      "status": "preview",
+      "pin": "main@1e290f512b9612c9dde19e3ea46ac729969ad6a1"
+    },
+    {
+      "name": "lxt_ltoi300",
+      "node": "300nm-LTOI",
+      "foundry": "Luxtelligence",
+      "design_types": [
+        "photonic"
+      ],
+      "source": "local",
+      "latest": "main-20261205",
+      "versions": [
+        "main-20261205"
+      ],
+      "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/lxt_ltoi300.vyges-pdk.json",
+      "mirror": "github.com/vyges-ip/luxtelligence-lxt-pdk-gf",
+      "content_hash": "e144cdda61b421ddf5097b2cfc2818b229e14e2ca902358098e3c1d4e57fd195",
+      "status": "preview",
+      "pin": "main@1e290f512b9612c9dde19e3ea46ac729969ad6a1"
+    },
+    {
+      "name": "siepic_ebeam",
+      "node": "220nm-SOI",
+      "foundry": "SiEPIC / UBC",
+      "design_types": [
+        "photonic"
+      ],
+      "source": "local",
+      "latest": "main-20261205",
+      "versions": [
+        "main-20261205"
+      ],
+      "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/siepic_ebeam.vyges-pdk.json",
+      "mirror": "github.com/vyges-ip/siepic-ebeam-pdk",
+      "content_hash": "3ca063aadee6f73612c78bcd843a24bf6c958870a699ac75007264d5031d34f5",
+      "status": "preview",
+      "pin": "main@b73f473d9311b39fdf5ad6d0bda6ba96a31225ef"
+    },
+    {
+      "name": "siepicfab_shuksan",
+      "node": "220nm-SOI",
+      "foundry": "SiEPICfab",
+      "design_types": [
+        "photonic"
+      ],
+      "source": "local",
+      "latest": "main-20261205",
+      "versions": [
+        "main-20261205"
+      ],
+      "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/siepicfab_shuksan.vyges-pdk.json",
+      "mirror": "github.com/vyges-ip/siepic-siepicfab-shuksan-pdk",
+      "content_hash": "ec45ed83883c026266fd170e5d576846f86cd7818a1a83356f3e5e20df259380",
+      "status": "preview",
+      "pin": "main@7f342cff6cc47ea4d7c7696e0fca988b7c99c977"
+    },
+    {
+      "name": "ubc_ebeam",
+      "node": "220nm-SOI",
+      "foundry": "SiEPIC / UBC",
+      "design_types": [
+        "photonic"
+      ],
+      "source": "local",
+      "latest": "main-20261205",
+      "versions": [
+        "main-20261205"
+      ],
+      "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/ubc_ebeam.vyges-pdk.json",
+      "mirror": "github.com/vyges-ip/gdsfactory-ubc",
+      "content_hash": "bdac995eb4fbc593913a7e11ac1cf1bb047e71b2ed2729de27db74c6bf9d1cca",
+      "status": "preview",
+      "pin": "main@fb8601c057cc576d72f56a416ff4945bf11fe216"
+    },
+    {
+      "name": "vtt_soi3um",
+      "node": "3um-SOI",
+      "foundry": "VTT",
+      "design_types": [
+        "photonic"
+      ],
+      "source": "local",
+      "latest": "main-20261205",
+      "versions": [
+        "main-20261205"
+      ],
+      "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/vtt_soi3um.vyges-pdk.json",
+      "mirror": "github.com/vyges-ip/gdsfactory-vtt",
+      "content_hash": "c90c7368dcf67af50d53ce428358863011fd6138b1097d32e2748da64a7afaef",
+      "status": "preview",
+      "pin": "main@d2c36e104d082da3268d70dc18ca6faa1afb774b"
     }
   ]
 }

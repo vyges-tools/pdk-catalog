@@ -1,0 +1,40 @@
+{
+  "x-version": "1.0.0",
+  "version": "main-20261205",
+  "name": "ubc_ebeam",
+  "node": "220nm-SOI",
+  "foundry": "SiEPIC / UBC",
+  "process": "Photonic, silicon-on-insulator, e-beam lithography",
+  "design_types": [
+    "photonic"
+  ],
+  "source": "local",
+  "access": "open",
+  "status": "preview",
+  "license": "Apache-2.0",
+  "maintainers": [
+    {
+      "name": "Vyges",
+      "url": "https://vyges.com/contact",
+      "github": "vyges"
+    }
+  ],
+  "root": "$UBC_PDK",
+  "upstream": {
+    "mirror": "github.com/vyges-ip/gdsfactory-ubc",
+    "origin": "https://github.com/gdsfactory/ubc",
+    "ref": "main@fb8601c057cc576d72f56a416ff4945bf11fe216",
+    "license": "MIT (gdsfactory)",
+    "note": "The mirror is a subset of upstream main@04cb7e3613e7ec2677d643bc9f99d52bcf6588d8; `ref` is the mirror's own commit. VYGES-MIRROR.md in the mirror says what is left out."
+  },
+  "collateral": {
+    "klayout_tech": "ubcpdk/klayout/tech/tech.lyt",
+    "klayout_layer_props": "ubcpdk/klayout/tech/layers.lyp",
+    "layer_table": "ubcpdk/layers.yaml",
+    "fixed_cells_gds": "ubcpdk/gds/EBeam",
+    "fixed_cells_sin_gds": "ubcpdk/gds/EBeam_SiN",
+    "sparameters": "sparameters",
+    "pcells_python": "ubcpdk/cells"
+  },
+  "description": "The same process as siepic_ebeam as a gdsfactory package: fixed and parametric cells and S-parameter data. Use siepic_ebeam for the DRC deck."
+}

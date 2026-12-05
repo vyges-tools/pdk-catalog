@@ -1,0 +1,40 @@
+{
+  "x-version": "1.0.0",
+  "version": "main-20261205",
+  "name": "siepicfab_shuksan",
+  "node": "220nm-SOI",
+  "foundry": "SiEPICfab",
+  "process": "Photonic, silicon-on-insulator with laser integration",
+  "design_types": [
+    "photonic"
+  ],
+  "source": "local",
+  "access": "open",
+  "status": "preview",
+  "license": "Apache-2.0",
+  "maintainers": [
+    {
+      "name": "Vyges",
+      "url": "https://vyges.com/contact",
+      "github": "vyges"
+    }
+  ],
+  "root": "$SIEPICFAB_SHUKSAN_PDK",
+  "upstream": {
+    "mirror": "github.com/vyges-ip/siepic-siepicfab-shuksan-pdk",
+    "origin": "https://github.com/SiEPIC/SiEPICfab_Shuksan_PDK",
+    "ref": "main@7f342cff6cc47ea4d7c7696e0fca988b7c99c977",
+    "license": "MIT (Lukas Chrostowski and contributors); one KLayout macro is GPL-2.0-or-later, see VYGES-MIRROR.md",
+    "note": "The mirror is a subset of upstream main@752a64710af7ae55e4b876d459597a0381d0dea1; `ref` is the mirror's own commit. VYGES-MIRROR.md in the mirror says what is left out."
+  },
+  "collateral": {
+    "klayout_tech": "klayout/siepicfab_shuksan_pdk/SiEPICfab_Shuksan_PDK.lyt",
+    "klayout_layer_props": "klayout/siepicfab_shuksan_pdk/SiEPICfab_Shuksan_PDK.lyp",
+    "klayout_drc": "klayout/siepicfab_shuksan_pdk/drc/SiEPICfab_Shuksan_DRC.lydrc",
+    "dft_rules": "klayout/siepicfab_shuksan_pdk/DFT.xml",
+    "waveguides": "klayout/siepicfab_shuksan_pdk/WAVEGUIDES.xml",
+    "fixed_cells_gds": "klayout/siepicfab_shuksan_pdk/gds/mature",
+    "pcells_python": "klayout/siepicfab_shuksan_pdk/pymacros/pcells_shuksan"
+  },
+  "description": "SiEPICfab Shuksan run: KLayout technology, DRC deck, waveguide table, fixed and parametric cells. Last changed upstream in 2023."
+}

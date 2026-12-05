@@ -1,0 +1,38 @@
+{
+  "x-version": "1.0.0",
+  "version": "main-20261205",
+  "name": "lxt_lnoi400",
+  "node": "400nm-LNOI",
+  "foundry": "Luxtelligence",
+  "process": "Photonic, thin-film lithium niobate",
+  "design_types": [
+    "photonic"
+  ],
+  "source": "local",
+  "access": "open",
+  "status": "preview",
+  "license": "Apache-2.0",
+  "maintainers": [
+    {
+      "name": "Vyges",
+      "url": "https://vyges.com/contact",
+      "github": "vyges"
+    }
+  ],
+  "root": "$LXT_PDK",
+  "upstream": {
+    "mirror": "github.com/vyges-ip/luxtelligence-lxt-pdk-gf",
+    "origin": "https://github.com/Luxtelligence/lxt_pdk_gf",
+    "ref": "main@1e290f512b9612c9dde19e3ea46ac729969ad6a1",
+    "license": "MIT (Luxtelligence)",
+    "note": "The mirror is a subset of upstream main@d16db6a4882657feb1ce696c16c604ff6cb7ccfa; `ref` is the mirror's own commit. VYGES-MIRROR.md in the mirror says what is left out."
+  },
+  "collateral": {
+    "klayout_tech": "lnoi400/klayout/tech.lyt",
+    "klayout_layer_props": "lnoi400/klayout/lnoi400.lyp",
+    "layer_table": "lnoi400/layers.yaml",
+    "pcells_python": "lnoi400/cells.py",
+    "models_python": "lnoi400/models.py"
+  },
+  "description": "Thin-film lithium niobate (gdsfactory): layer tables, parametric cells and circuit models. Luxtelligence gives its DRC deck out on request."
+}

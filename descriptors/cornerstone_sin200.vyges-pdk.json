@@ -1,0 +1,36 @@
+{
+  "x-version": "1.0.0",
+  "version": "main-20261205",
+  "name": "cornerstone_sin200",
+  "node": "200nm-SiN",
+  "foundry": "CORNERSTONE",
+  "process": "Photonic, silicon nitride, 200 nm",
+  "design_types": [
+    "photonic"
+  ],
+  "source": "local",
+  "access": "open",
+  "status": "preview",
+  "license": "Apache-2.0",
+  "maintainers": [
+    {
+      "name": "Vyges",
+      "url": "https://vyges.com/contact",
+      "github": "vyges"
+    }
+  ],
+  "root": "$CSPDK",
+  "upstream": {
+    "mirror": "github.com/vyges-ip/gdsfactory-cspdk",
+    "origin": "https://github.com/gdsfactory/cspdk",
+    "ref": "main@8e7e409849bd6f232f2d2f597f43ba030f3a421e",
+    "license": "MIT (gdsfactory)",
+    "note": "The mirror is a subset of upstream main@2105319f7173996dc775b61c18126a0be7951f32; `ref` is the mirror's own commit. VYGES-MIRROR.md in the mirror says what is left out."
+  },
+  "collateral": {
+    "layer_table": "cspdk/sin200/layers.yaml",
+    "fixed_cells_gds": "cspdk/sin200/gds",
+    "pcells_python": "cspdk/sin200/cells.py"
+  },
+  "description": "CORNERSTONE silicon nitride, 200 nm (gdsfactory): layer tables, fixed and parametric cells. No DRC deck in the repository."
+}

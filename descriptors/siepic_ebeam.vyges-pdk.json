@@ -1,0 +1,43 @@
+{
+  "x-version": "1.0.0",
+  "version": "main-20261205",
+  "name": "siepic_ebeam",
+  "node": "220nm-SOI",
+  "foundry": "SiEPIC / UBC",
+  "process": "Photonic, silicon-on-insulator, e-beam lithography",
+  "design_types": [
+    "photonic"
+  ],
+  "source": "local",
+  "access": "open",
+  "status": "preview",
+  "license": "Apache-2.0",
+  "maintainers": [
+    {
+      "name": "Vyges",
+      "url": "https://vyges.com/contact",
+      "github": "vyges"
+    }
+  ],
+  "root": "$SIEPIC_EBEAM_PDK",
+  "upstream": {
+    "mirror": "github.com/vyges-ip/siepic-ebeam-pdk",
+    "origin": "https://github.com/SiEPIC/SiEPIC_EBeam_PDK",
+    "ref": "main@b73f473d9311b39fdf5ad6d0bda6ba96a31225ef",
+    "license": "MIT (Lukas Chrostowski and contributors); one KLayout macro is GPL-2.0-or-later, see VYGES-MIRROR.md",
+    "note": "The mirror is a subset of upstream master@363fbb52eefa8669100499ab531d3fe7befc4867; `ref` is the mirror's own commit. VYGES-MIRROR.md in the mirror says what is left out."
+  },
+  "collateral": {
+    "klayout_tech": "klayout/EBeam/EBeam.lyt",
+    "klayout_layer_props": "klayout/EBeam/EBeam.lyp",
+    "klayout_drc": "klayout/EBeam/drc/SiEPIC_EBeam.drc",
+    "dft_rules": "klayout/EBeam/DFT.xml",
+    "waveguides": "klayout/EBeam/WAVEGUIDES.xml",
+    "waveguides_sin": "klayout/EBeam/WAVEGUIDES_SiN.xml",
+    "fixed_cells_gds": "klayout/EBeam/gds/EBeam",
+    "fixed_cells_sin_gds": "klayout/EBeam/gds/EBeam_SiN",
+    "sparameters": "klayout/EBeam/CML/EBeam/source_data",
+    "pcells_python": "klayout/EBeam/pymacros/pcells_EBeam"
+  },
+  "description": "220 nm silicon photonics at 1310 and 1550 nm, the kit of the openEBL runs: KLayout technology, DRC deck, design-for-test rules, waveguide tables, fixed and parametric cells."
+}

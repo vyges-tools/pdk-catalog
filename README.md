@@ -53,6 +53,23 @@ stay hand-maintained.
 | `icsprout55` | 55nm | icsprout | local | [icsprout55](https://github.com/vyges-tools/icsprout55) |
 | `gt2n` | 2nm (predictive) | Georgia Tech | local | [gt2n](https://github.com/vyges-tools/gt2n) |
 
+### Photonic PDKs (preview)
+
+| PDK | platform | foundry | mirror |
+|---|---|---|---|
+| `siepic_ebeam` | 220 nm silicon, e-beam | SiEPIC / UBC | [siepic-ebeam-pdk](https://github.com/vyges-ip/siepic-ebeam-pdk) |
+| `siepicfab_shuksan` | 220 nm silicon with laser integration | SiEPICfab | [siepic-siepicfab-shuksan-pdk](https://github.com/vyges-ip/siepic-siepicfab-shuksan-pdk) |
+| `ubc_ebeam` | the `siepic_ebeam` process for gdsfactory | SiEPIC / UBC | [gdsfactory-ubc](https://github.com/vyges-ip/gdsfactory-ubc) |
+| `cornerstone_si220` `cornerstone_si340` `cornerstone_si500` | 220, 340 and 500 nm silicon | CORNERSTONE | [gdsfactory-cspdk](https://github.com/vyges-ip/gdsfactory-cspdk) |
+| `cornerstone_sin200` `cornerstone_sin300` | 200 and 300 nm silicon nitride | CORNERSTONE | [gdsfactory-cspdk](https://github.com/vyges-ip/gdsfactory-cspdk) |
+| `lxt_lnoi400` `lxt_ltoi300` | thin-film lithium niobate and tantalate | Luxtelligence | [luxtelligence-lxt-pdk-gf](https://github.com/vyges-ip/luxtelligence-lxt-pdk-gf) |
+| `vtt_soi3um` | 3 um silicon | VTT | [gdsfactory-vtt](https://github.com/vyges-ip/gdsfactory-vtt) |
+
+These carry layer tables and cells, and the two SiEPIC kits also carry KLayout DRC decks (`klayout_drc`). They have no timing
+corners or standard-cell libraries. The mirrors live in `vyges-ip` and hold part of each upstream repository;
+`VYGES-MIRROR.md` in each says what is left out and under which licence the files are. Each descriptor pins the
+mirror's own commit, so `versions[]` is hand-maintained.
+
 > **Preview (`status: preview`):** `gt2n` is served but flagged — the initial release characterizes a
 > single corner (tt, 0.7 V, 25 C; upstream says 3 corners are under development) and ships no
 > behavioral Verilog and no SRAM. Upstream carries **no git tags**, so the descriptor pins a commit

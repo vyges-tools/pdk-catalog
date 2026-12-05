@@ -1,0 +1,37 @@
+{
+  "x-version": "1.0.0",
+  "version": "main-20261205",
+  "name": "lxt_ltoi300",
+  "node": "300nm-LTOI",
+  "foundry": "Luxtelligence",
+  "process": "Photonic, thin-film lithium tantalate",
+  "design_types": [
+    "photonic"
+  ],
+  "source": "local",
+  "access": "open",
+  "status": "preview",
+  "license": "Apache-2.0",
+  "maintainers": [
+    {
+      "name": "Vyges",
+      "url": "https://vyges.com/contact",
+      "github": "vyges"
+    }
+  ],
+  "root": "$LXT_PDK",
+  "upstream": {
+    "mirror": "github.com/vyges-ip/luxtelligence-lxt-pdk-gf",
+    "origin": "https://github.com/Luxtelligence/lxt_pdk_gf",
+    "ref": "main@1e290f512b9612c9dde19e3ea46ac729969ad6a1",
+    "license": "MIT (Luxtelligence)",
+    "note": "The mirror is a subset of upstream main@d16db6a4882657feb1ce696c16c604ff6cb7ccfa; `ref` is the mirror's own commit. VYGES-MIRROR.md in the mirror says what is left out."
+  },
+  "collateral": {
+    "klayout_layer_props": "ltoi300/klayout/ltoi300.lyp",
+    "layer_table": "ltoi300/layers.yaml",
+    "pcells_python": "ltoi300/cells.py",
+    "models_python": "ltoi300/models.py"
+  },
+  "description": "Thin-film lithium tantalate (gdsfactory), in the same repository as lxt_lnoi400: layer tables, parametric cells and circuit models."
+}

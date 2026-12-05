@@ -1,0 +1,37 @@
+{
+  "x-version": "1.0.0",
+  "version": "main-20261205",
+  "name": "vtt_soi3um",
+  "node": "3um-SOI",
+  "foundry": "VTT",
+  "process": "Photonic, thick silicon-on-insulator",
+  "design_types": [
+    "photonic"
+  ],
+  "source": "local",
+  "access": "open",
+  "status": "preview",
+  "license": "Apache-2.0",
+  "maintainers": [
+    {
+      "name": "Vyges",
+      "url": "https://vyges.com/contact",
+      "github": "vyges"
+    }
+  ],
+  "root": "$VTT_PDK",
+  "upstream": {
+    "mirror": "github.com/vyges-ip/gdsfactory-vtt",
+    "origin": "https://github.com/gdsfactory/vtt",
+    "ref": "main@d2c36e104d082da3268d70dc18ca6faa1afb774b",
+    "license": "MIT (gdsfactory, VTT)",
+    "note": "The mirror is a subset of upstream main@001df503792a0297165c239d3c63de1322add10a; `ref` is the mirror's own commit. VYGES-MIRROR.md in the mirror says what is left out."
+  },
+  "collateral": {
+    "klayout_tech": "gvtt/klayout/tech.lyt",
+    "klayout_layer_props": "gvtt/klayout/layers.lyp",
+    "layer_table": "gvtt/layers.yaml",
+    "pcells_python": "gvtt/components"
+  },
+  "description": "VTT 3 um silicon photonics, the public part (gdsfactory): layer tables and parametric cells. No DRC deck."
+}
