@@ -30,6 +30,7 @@
       "lef": "libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef",
       "dont_use": "libs.tech/openlane/sky130_fd_sc_hd/drc_exclude.cells",
       "synth_dont_use": "libs.tech/openlane/sky130_fd_sc_hd/no_synth.cells",
+      "cell_flow_config": "libs.tech/openlane/sky130_fd_sc_hd/config.tcl",
       "lib": {
         "tt_025C_1v80": "libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
         "ss_n40C_1v60": "libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_n40C_1v60.lib",
@@ -45,7 +46,8 @@
     "klayout_layer_props": "libs.tech/klayout/tech/sky130A.lyp",
     "klayout_layer_map": "libs.tech/klayout/tech/sky130A.map",
     "drc_deck": "libs.tech/klayout/drc/sky130A_mr.drc",
-    "lvs_deck": "libs.tech/netgen/sky130A_setup.tcl"
+    "lvs_deck": "libs.tech/netgen/sky130A_setup.tcl",
+    "flow_config": "libs.tech/openlane/config.tcl"
   },
   "description": "Open sky130A, built from open_pdks (mirrored under github.com/vyges-tools/open_pdks; origin rtimothyedwards/open_pdks), installed under $PDK_ROOT/sky130A (single library shown: sky130_fd_sc_hd; the PDK also ships hvl/hs/ms/ls/lp/hdll as additional cell_libraries[] entries). extract_rules is Vyges-authored collateral colocated with the descriptor under vyges-additions/sky130a/; paths under root follow the open_pdks install layout."
 }

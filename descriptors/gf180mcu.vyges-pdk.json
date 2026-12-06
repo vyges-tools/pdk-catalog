@@ -28,6 +28,7 @@
       "spice": "libs.ref/gf180mcu_fd_sc_mcu7t5v0/spice/gf180mcu_fd_sc_mcu7t5v0.spice",
       "dont_use": "libs.tech/librelane/gf180mcu_fd_sc_mcu7t5v0/pnr_exclude.cells",
       "synth_dont_use": "libs.tech/librelane/gf180mcu_fd_sc_mcu7t5v0/synth_exclude.cells",
+      "cell_flow_config": "libs.tech/librelane/gf180mcu_fd_sc_mcu7t5v0/config.tcl",
       "gds": "libs.ref/gf180mcu_fd_sc_mcu7t5v0/gds/gf180mcu_fd_sc_mcu7t5v0.gds",
       "lef": "libs.ref/gf180mcu_fd_sc_mcu7t5v0/lef/gf180mcu_fd_sc_mcu7t5v0.lef",
       "lib": {
@@ -44,7 +45,8 @@
     "klayout_layer_props": "libs.tech/klayout/tech/gf180mcu.lyp",
     "klayout_layer_map": "libs.tech/klayout/tech/gf180mcu.map",
     "drc_deck": "libs.tech/klayout/drc/gf180mcu.drc",
-    "lvs_deck": "libs.tech/klayout/lvs/gf180mcu.lvs"
+    "lvs_deck": "libs.tech/klayout/lvs/gf180mcu.lvs",
+    "flow_config": "libs.tech/librelane/config.tcl"
   },
   "description": "Open GlobalFoundries 180nm MCU (5V), built from open_pdks (the same builder as sky130; mirrored under github.com/vyges-tools/open_pdks), installed under $PDK_ROOT/gf180mcuD. The 7-track 5V cell library is shown; gf180 also ships 9-track and other IO/voltage libraries as additional cell_libraries[]. Paths follow the open_pdks install layout."
 }
