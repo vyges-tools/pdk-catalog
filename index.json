@@ -1,7 +1,7 @@
 {
   "schema": "vyges-pdk-catalog/index-v1",
-  "generated_at": "2026-12-05T02:50:57Z",
-  "generated_sha": "2c8f40c5654daacfb5a81d4b7b7d1e528c973e83",
+  "generated_at": "2026-12-06T03:41:12Z",
+  "generated_sha": "f701adf7aa2885510ef35e0b8a5fe19262de6281",
   "repo": "vyges-tools/pdk-catalog",
   "org": "vyges-tools",
   "pdk_count": 19,
@@ -23,7 +23,7 @@
       ],
       "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/sky130a.vyges-pdk.json",
       "mirror": "github.com/vyges-tools/open_pdks",
-      "content_hash": "944a30e8935408001799496c0c9c269fd79083f7724209ff2f439c8638ba561e"
+      "content_hash": "720acd5bd5552bffe4adcca26721c259faa008f43cadd9c9314bd48b1e6ca03e"
     },
     {
       "name": "gf180mcu",
@@ -41,7 +41,7 @@
       ],
       "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/gf180mcu.vyges-pdk.json",
       "mirror": "github.com/vyges-tools/open_pdks",
-      "content_hash": "80e844b5f81222b6005ce6fb9138b3ea1674ef06e5a1288dc667344524dc71a4"
+      "content_hash": "d24fea306775b2898edcf0d0142987066ebe286e7381928c540f930e825011a8"
     },
     {
       "name": "ihp_sg13g2",
@@ -64,7 +64,7 @@
       ],
       "descriptor_url": "https://raw.githubusercontent.com/vyges-tools/pdk-catalog/main/descriptors/ihp_sg13g2.vyges-pdk.json",
       "mirror": "github.com/vyges-tools/ihp-open-pdk",
-      "content_hash": "0faabc0d4a5e042ef05b82a45d6a38930e30db022fb3672abaf3b40e2991f290",
+      "content_hash": "71111962a52074d97ec49925607596cd8114fff7c5509872fa4887fac5ba0366",
       "pin": "dev@17dc8dc3ca96d6c3d0251f88d1a19f09532c3687"
     },
     {
