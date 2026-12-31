@@ -79,11 +79,11 @@
   ],
   "collateral": {
     "tech_lef": "libs.ref/sg13g2_stdcell/lef/sg13g2_tech.lef",
-    "primitives_spice": "libs.tech/ngspice/models/sg13g2.lib",
+    "primitives_spice": "libs.tech/ngspice/models/cornerMOSlv.lib",
     "klayout_tech": "libs.tech/klayout/tech/sg13g2.lyt",
     "klayout_layer_props": "libs.tech/klayout/tech/sg13g2.lyp",
     "klayout_layer_map": "libs.tech/klayout/tech/sg13g2.map",
-    "drc_deck": "libs.tech/klayout/tech/drc/sg13g2_minimal.lydrc",
+    "drc_deck": "libs.tech/klayout/tech/drc/ihp-sg13g2.drc",
     "lvs_deck": "libs.tech/klayout/tech/lvs/sg13g2.lvs",
     "flow_config": "libs.tech/librelane/config.tcl"
   },
